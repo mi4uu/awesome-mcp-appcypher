@@ -275,6 +275,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://pipedream.com/s.v0/app_Noh9dw/logo/orig" height="14"/> [Slite](https://github.com/fajarmf/slite-mcp) - Model Context Protocol server for Slite integration. Search and retrieve notes, browse note hierarchies, and access content from your Slite workspace.
 - <img src="https://cdn.simpleicons.org/todoist/E44332" height="14"/> [Todoist](https://github.com/abhiz123/todoist-mcp-server) - An MCP server implementation for Todoist, enabling natural language task management.
 - <img src="https://cdn.simpleicons.org/googlekeep/FFBB00" height="14"/> [Google Keep](https://github.com/feuerdev/keep-mcp) - Read, create, update and delete Google Keep notes.
+- <img src="https://raw.githubusercontent.com/mi4uu/brain.md/main/web/public/brainmdlogo.png" height="14"/> [brain.md](https://github.com/mi4uu/brain.md) - Local-first markdown vault with a built-in MCP server. 16 tools + 2 resources for read/write/search/tasks plus semantic helpers (`find_related`, `semantic_outline`, `context_for_query` token-budgeted chunk packing, `find_orphans`, `weekly_digest`, `compare_notes`). Per-folder agent permissions, embedded WASM ONNX RAG (zero native deps), single Bun binary.
 
 <br />
 
